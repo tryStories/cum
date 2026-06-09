@@ -1,0 +1,9 @@
+{
+    "token": "TWOJ_TOKEN_BOTA_TUTAJ",
+    "db": {
+        "host": "sql.25.svpj.link",
+        "user": "db_113514",
+        "password": "3mbjvanv",
+        "database": "db_113514"
+    }
+}

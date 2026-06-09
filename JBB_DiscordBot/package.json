@@ -1,0 +1,10 @@
+{
+  "name": "jbb-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot dla JBB pozwalający na linkowanie kont z bazą MTA",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.13.0",
+    "mysql2": "^3.6.1"
+  }
+}
